@@ -1,4 +1,6 @@
-Simple yet fancy particles effect made for Godot4.
+
+
+Simple yet fancy particles effect made for Godot 4.
 
 Inspired by particles.js.
 
